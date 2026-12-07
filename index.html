@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LBJ Dev</title>
+<meta name="description" content="Sitios web, apps, sistemas a la medida y registro en Google Maps para negocios locales y contratistas en México y Estados Unidos." data-ia="content:metaD">
+<meta name="theme-color" content="#2340e0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffc62b'/%3E%3Crect x='4' y='8' width='24' height='9' fill='%23fff'/%3E%3Cpath d='M4 8h6v9H4zm12 0h6v9h-6z' fill='%232340e0'/%3E%3Ccircle cx='7' cy='17' r='3' fill='%232340e0'/%3E%3Ccircle cx='13' cy='17' r='3' fill='%23fff'/%3E%3Ccircle cx='19' cy='17' r='3' fill='%232340e0'/%3E%3Ccircle cx='25' cy='17' r='3' fill='%23fff'/%3E%3Crect x='9' y='22' width='14' height='6' rx='1.5' fill='%232340e0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"LBJ Dev","description":"Sitios web, apps, sistemas a la medida y registro en Google Maps para negocios.","telephone":"+1-945-209-3095","email":"joshuabejaranog21@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Montemorelos","addressRegion":"Nuevo León","addressCountry":"MX"},"areaServed":["MX","US"],"knowsLanguage":["es","en"]}</script>
+<style>
+/* VOICE   occasion: a bright, friendly shopfront poster for owners of local businesses
+   IDEA    a town's main street, with hand-painted shop signs and striped awnings
+   PICTURE a row of shops with "Tu negocio" in the middle and a map pin landing on its roof
+   COLOUR  white ground; cobalt fields lead, sun yellow supports, rosa mexicano marks the pin and WhatsApp
+   TYPE    Archivo throughout: semi-expanded heavy cuts for signs and headings, normal width for text
+   LAYOUT  laptop: title across the top with actions at right, street full-bleed beneath; phone: title, listing card, street, actions */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f26);--ink:light-dark(#121528,#eef0ff);--mute:light-dark(#4a5070,#aab2da);--co:light-dark(#2340e0,#141d66);--co2:light-dark(#4c68ff,#28369e);--mark:light-dark(#2340e0,#7d93ff);--onmark:light-dark(#fff,#0b0f26);--sun:#ffc62b;--rosa:light-dark(#e6007e,#ff3d9e);--tint:light-dark(#eef1ff,#141a3d);--tint2:light-dark(#dde3ff,#232c60);--card:light-dark(#fff,#121836);--line:light-dark(#d5dbf5,#2a335f);--f:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--f);overflow-x:clip}
+h1,h2,h3{margin:0;font-family:var(--f);font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:20px;line-height:1.2}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border:2px solid transparent;border-radius:999px;font:700 16px/1.2 var(--f);text-decoration:none;white-space:nowrap;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.sun{background:var(--sun);color:#121528}.btn.co{background:var(--mark);color:var(--onmark)}.btn.line{border-color:rgb(255 255 255/.65);color:#fff}.btn.ghost{border-color:var(--line);background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip">Saltar al contenido</a>
+
+<style>
+.skip{position:absolute;left:16px;top:-80px;z-index:30;padding:10px 16px;border-radius:10px;background:var(--sun);color:#121528;font-weight:700}
+.skip:focus{top:12px}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px 14px;min-height:68px;padding:10px max(5vw,16px,calc((100vw - 1240px)/2));background:var(--co);color:#fff}
+.top :focus-visible{outline-color:var(--sun)}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;font:800 20px/1 var(--f);font-stretch:115%;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}
+.nav{display:flex;gap:2px}
+.nav a{padding:10px 12px;border-radius:10px;font-size:16px;font-weight:600;text-decoration:none}
+.nav a:hover{background:rgb(255 255 255/.14)}
+.lang{display:flex;padding:2px;border:2px solid rgb(255 255 255/.55);border-radius:999px}
+.lang button{min-width:44px;min-height:36px;border:0;border-radius:999px;background:none;color:#fff;font:700 14px/1 var(--f);cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#16239a}
+.top .btn{min-height:44px;padding:10px 18px}
+.menu{display:none;place-items:center;width:44px;height:44px;border:0;border-radius:12px;background:rgb(255 255 255/.14);color:#fff;cursor:pointer}
+.menu svg{width:22px;height:22px}
+@media (max-width:1140px){.menu{display:grid}.nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;padding:8px max(5vw,16px) 20px;border-top:1px solid rgb(255 255 255/.2);background:var(--co)}.top.open .nav{display:flex}.nav a{padding:14px 8px;font-size:18px}}
+@media (max-width:640px){.top .cta{display:none}.brand{font-size:18px}.brand svg{width:30px;height:30px}}
+@media (max-width:400px){.brand{gap:8px;font-size:16px}.brand svg{width:28px;height:28px}.lang button{min-width:40px}}
+</style>
+<header class="top">
+<a class="brand" href="#main"><svg aria-hidden="true"><use href="#mk"/></svg>LBJ Dev</a>
+<nav class="nav" id="nav">
+<a href="#servicios" data-i="n1">Servicios</a>
+<a href="#proyectos" data-i="n2">Proyectos</a>
+<a href="#cotizacion" data-i="n3">Cotización</a>
+<a href="#contacto" data-i="n4">Contacto</a>
+</nav>
+<div class="lang" role="group" aria-label="Idioma" data-ia="aria-label:langL"><button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+<a class="btn sun cta" data-wa="q" href="https://wa.me/19452093095" target="_blank" rel="noopener"><span data-i="cta">Cotizar por WhatsApp</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-ia="aria-label:menuL"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+</header>
+
+<main id="main">
+<style>
+:root{--far:light-dark(#3b58ee,#18247c);--winf:light-dark(#5b75ff,#ffd56b);--orb:light-dark(#ffd24d,#eef0ff);--walk:light-dark(#dfe5ff,#1b2252);--curb:light-dark(#b8c3f5,#2c3674);--pole:light-dark(#16239a,#0a1040);--lamp:light-dark(transparent,rgb(255 198 43/.2));--leaf:light-dark(#1f9d55,#1d7a48);--front:light-dark(#fff,#dfe5ff);--f1:light-dark(#ffa3cf,#8f3a69);--f2:light-dark(#ffe17e,#8d7a2e);--f3:light-dark(#bccaff,#46559f);--f4:light-dark(#f2f5ff,#7c88bd);--gl1:light-dark(#dfe7ff,#ffe08a);--gl2:light-dark(#fff,#ffb21e)}
+.hero{--g:max(5vw,16px,calc((100vw - 1240px)/2));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);grid-template-areas:"hx hc" "sc sc";gap:clamp(24px,3vw,40px) 48px;align-items:end;padding:clamp(36px,5vw,64px) var(--g) 0;background:var(--co);color:#fff}
+.hero :focus-visible{outline-color:var(--sun)}
+.hx{grid-area:hx}
+.hero h1{font-size:clamp(34px,4.3vw,54px)}
+.hx p{max-width:58ch;margin-top:18px;font-size:18px;color:rgb(255 255 255/.88)}
+.hc{grid-area:hc;display:grid;gap:16px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:16px}
+.facts li{display:flex;align-items:center;gap:10px}
+.facts svg{width:20px;height:20px;flex:none}
+.sc{grid-area:sc;position:relative;height:clamp(260px,24vw,520px);margin-inline:calc(var(--g)*-1)}
+.street{position:absolute;inset:0;display:block;width:100%;height:100%}
+.street use{--sg:var(--front);--fr:var(--pole);--dr:var(--pole)}
+.sign{font:900 19px var(--f);font-stretch:110%;text-anchor:middle;fill:var(--sun)}
+.sign.s{font-size:20px;font-weight:800;fill:var(--co)}
+.dsign{font:800 9.5px var(--f);text-anchor:middle;fill:var(--rosa)}
+.pin{animation:drop .9s cubic-bezier(.3,1.5,.55,1) .2s both}
+@keyframes drop{from{transform:translateY(-80px);opacity:0}to{transform:none;opacity:1}}
+.ring{fill:none;stroke:var(--sun);stroke-width:3;opacity:0;transform-box:fill-box;transform-origin:center;animation:ring 2.8s ease-out 1.2s infinite}
+.ring+.ring{animation-delay:2.6s}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(3.4);opacity:0}}
+.card{grid-area:sc;justify-self:end;align-self:end;position:relative;z-index:1;width:300px;margin-bottom:clamp(44px,5vw,76px);padding:16px 18px 18px;border-radius:18px;background:var(--card);color:var(--ink);box-shadow:0 6px 0 rgb(0 0 0/.18)}
+.cl{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:13px;color:var(--mute)}
+.cl svg{width:12px;height:18px;flex:none}
+.cn{font:800 22px/1.1 var(--f);font-stretch:110%;letter-spacing:-.01em}
+.cm{margin-top:3px;font-size:14px;color:var(--mute)}
+.cs{margin-top:6px;font-size:14px}.cs b{color:var(--mark)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chips span{padding:6px 10px;border-radius:999px;background:var(--tint);color:var(--mark);font-size:13px;font-weight:600}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"hx" "cd" "sc" "hc"}.card{grid-area:cd;justify-self:center;align-self:auto;margin:6px 0 -14px}.card::after{content:"";position:absolute;left:50%;bottom:-11px;margin-left:-11px;border:11px solid transparent;border-bottom:0;border-top-color:var(--card)}.hc{padding-bottom:44px}.facts{display:flex;flex-wrap:wrap;gap:8px 20px}}
+@media (max-width:600px){.hx p{font-size:17px}.card{width:100%}}
+</style>
+<section class="hero" aria-labelledby="h-h">
+<div class="hx">
+<h1 id="h-h" data-i="h1">Ponemos tu negocio en internet y en Google.</h1>
+<p data-i="hp">Hacemos sitios web, apps y sistemas a la medida, y registramos tu negocio en Google Maps. Para negocios locales y para contratistas como restauración y techos.</p>
+</div>
+<div class="hc">
+<div class="acts">
+<a class="btn sun" data-wa="q" href="https://wa.me/19452093095" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#chat"/></svg><span data-i="cta">Cotizar por WhatsApp</span></a>
+<a class="btn line" href="#servicios" data-i="see">Ver servicios</a>
+</div>
+<ul class="facts">
+<li><svg aria-hidden="true"><use href="#ck"/></svg><span data-i="f1">Cotización gratis</span></li>
+<li><svg aria-hidden="true"><use href="#ck"/></svg><span data-i="f2">Precios fijos y por escrito</span></li>
+<li><svg aria-hidden="true"><use href="#ck"/></svg><span data-i="f3">En español o inglés, en México y EE. UU.</span></li>
+</ul>
+</div>
+<div class="sc" aria-hidden="true">
+<svg class="street" viewBox="0 0 1800 400" preserveAspectRatio="xMidYMax slice">
+<defs>
+<linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--co)"/><stop offset="1" style="stop-color:var(--co2)"/></linearGradient>
+<linearGradient id="ggl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--gl1)"/><stop offset="1" style="stop-color:var(--gl2)"/></linearGradient>
+<pattern id="win" width="26" height="34" patternUnits="userSpaceOnUse"><rect x="8" y="10" width="10" height="13" rx="1" style="fill:var(--winf)"/></pattern>
+<clipPath id="pclip"><path d="M0 0C-7-12-30-38-30-64A30 30 0 1 1 30-64C30-38 7-12 0 0Z"/></clipPath>
+<symbol id="pin" viewBox="-32 -96 64 98">
+<path d="M0 0C-7-12-30-38-30-64A30 30 0 1 1 30-64C30-38 7-12 0 0Z" style="fill:var(--rosa)"/>
+<rect x="5" y="-96" width="30" height="98" fill="#000" opacity=".18" clip-path="url(#pclip)"/>
+<path d="M-22-81A27 27 0 0 1-4-90.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+<circle cy="-64" r="12" fill="#fff"/>
+</symbol>
+<symbol id="shop" viewBox="0 0 260 230">
+<rect width="260" height="230" fill="currentColor"/>
+<rect width="260" height="16" fill="#000" opacity=".14"/>
+<rect x="20" y="28" width="220" height="38" rx="3" style="fill:var(--sg)"/>
+<rect x="18" y="114" width="142" height="100" style="fill:var(--fr)"/>
+<rect x="23" y="119" width="132" height="90" fill="url(#ggl)"/>
+<rect x="23" y="176" width="132" height="4" style="fill:var(--fr)"/>
+<rect x="34" y="154" width="22" height="22" rx="3" style="fill:var(--aw)"/>
+<rect x="62" y="162" width="30" height="14" rx="3" style="fill:var(--fr)" opacity=".5"/>
+<rect x="100" y="148" width="18" height="28" rx="3" style="fill:var(--aw)" opacity=".7"/>
+<rect x="172" y="114" width="68" height="116" style="fill:var(--fr)"/>
+<rect x="177" y="119" width="58" height="111" style="fill:var(--dr)"/>
+<rect x="186" y="129" width="40" height="46" rx="3" fill="url(#ggl)"/>
+<circle cx="226" cy="188" r="3.5" fill="#fff"/>
+<rect y="108" width="260" height="22" fill="#000" opacity=".12"/>
+<rect y="76" width="260" height="32" style="fill:var(--front)"/>
+<g style="fill:var(--aw)"><rect y="76" width="43.4" height="32"/><rect x="86.7" y="76" width="43.4" height="32"/><rect x="173.3" y="76" width="43.4" height="32"/><ellipse cx="21.7" cy="108" rx="21.7" ry="10"/><ellipse cx="108.4" cy="108" rx="21.7" ry="10"/><ellipse cx="195" cy="108" rx="21.7" ry="10"/></g>
+<g style="fill:var(--front)"><ellipse cx="65" cy="108" rx="21.7" ry="10"/><ellipse cx="151.7" cy="108" rx="21.7" ry="10"/><ellipse cx="238.4" cy="108" rx="21.7" ry="10"/></g>
+<rect y="16" width="5" height="214" fill="#fff" opacity=".3"/>
+<rect x="248" y="16" width="12" height="214" fill="#000" opacity=".08"/>
+<rect y="222" width="260" height="8" fill="#000" opacity=".18"/>
+</symbol>
+<symbol id="school" viewBox="0 0 50 46">
+<path d="M25 3 2 19h46Z" style="fill:var(--mark)"/>
+<rect x="7.5" y="19" width="35" height="25" style="fill:var(--card);stroke:var(--mark)" stroke-width="3"/>
+<rect x="20" y="29" width="10" height="15" style="fill:var(--mark)"/>
+</symbol>
+<symbol id="mk" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ffc62b"/><rect x="4" y="8" width="24" height="9" fill="#fff"/><path d="M4 8h6v9H4zm12 0h6v9h-6z" fill="#2340e0"/><circle cx="7" cy="17" r="3" fill="#2340e0"/><circle cx="13" cy="17" r="3" fill="#fff"/><circle cx="19" cy="17" r="3" fill="#2340e0"/><circle cx="25" cy="17" r="3" fill="#fff"/><rect x="9" y="22" width="14" height="6" rx="1.5" fill="#2340e0"/></symbol>
+<symbol id="ck" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#ffc62b"/><path d="M5.8 10.4l2.8 2.8 5.6-6" fill="none" stroke="#121528" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M7.5 17.6A8 8 0 1 0 4.6 14.5L3.5 20Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><g fill="currentColor"><circle cx="8.5" cy="11" r="1.3"/><circle cx="12" cy="11" r="1.3"/><circle cx="15.5" cy="11" r="1.3"/></g></symbol>
+<symbol id="van" viewBox="0 0 204 92">
+<g style="fill:var(--pole)"><rect x="66" y="8" width="5" height="8"/><rect x="182" y="8" width="5" height="8"/></g>
+<path d="M60 2h140M60 9h140M70 2v7M84 2v7M98 2v7M112 2v7M126 2v7M140 2v7M154 2v7M168 2v7M182 2v7M196 2v7" fill="none" style="stroke:var(--sun)" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M204 78V24a10 10 0 0 0-10-10H62L30 38H12A10 10 0 0 0 2 48v30Z" style="fill:var(--front)"/>
+<path d="M58 20 36 36h22Z" fill="url(#ggl)"/>
+<rect x="64" y="20" width="24" height="16" rx="2" fill="url(#ggl)"/>
+<path d="M92 18v58" stroke="#000" stroke-width="2" opacity=".12"/>
+<rect x="2" y="52" width="202" height="8" style="fill:var(--rosa)"/>
+<text x="150" y="45" font-family="Archivo,system-ui,sans-serif" font-weight="900" font-size="24" text-anchor="middle" style="fill:var(--co)">24/7</text>
+<rect x="2" y="62" width="202" height="16" fill="#000" opacity=".08"/>
+<rect x="2" y="44" width="6" height="6" rx="2" style="fill:var(--sun)"/>
+<g style="fill:var(--pole)"><circle cx="40" cy="78" r="14"/><circle cx="170" cy="78" r="14"/></g>
+<g style="fill:var(--tint2)"><circle cx="40" cy="78" r="5"/><circle cx="170" cy="78" r="5"/></g>
+</symbol>
+<g id="farR"><rect x="20" y="150" width="140" height="220"/><rect x="200" y="118" width="96" height="252"/><rect x="420" y="160" width="130" height="210"/><rect x="636" y="126" width="88" height="244"/><rect x="1080" y="138" width="120" height="232"/><rect x="1290" y="110" width="100" height="260"/><rect x="1500" y="150" width="150" height="220"/><rect x="1700" y="124" width="90" height="246"/></g>
+</defs>
+<rect width="1800" height="400" fill="url(#gsky)"/>
+<circle cx="1540" cy="92" r="44" style="fill:var(--orb)"/>
+<use href="#farR" style="fill:var(--far)"/>
+<use href="#farR" fill="url(#win)"/>
+<use href="#shop" x="-83" y="186" width="208" height="184" style="color:var(--f4);--aw:var(--rosa)"/>
+<use href="#shop" x="125" y="172" width="224" height="198" style="color:var(--f1);--aw:var(--sun)"/>
+<use href="#shop" x="349" y="191" width="203" height="179" style="color:var(--f2);--aw:var(--co)"/>
+<use href="#shop" x="552" y="177" width="218" height="193" style="color:var(--f3);--aw:var(--rosa)"/>
+<use href="#shop" x="1030" y="186" width="208" height="184" style="color:var(--f1);--aw:var(--co)"/>
+<use href="#shop" x="1238" y="172" width="224" height="198" style="color:var(--f3);--aw:var(--sun)"/>
+<use href="#shop" x="1462" y="191" width="203" height="179" style="color:var(--f2);--aw:var(--rosa)"/>
+<use href="#shop" x="1665" y="177" width="218" height="193" style="color:var(--f4);--aw:var(--co)"/>
+<use href="#shop" x="770" y="140" width="260" height="230" style="color:var(--front);--aw:var(--sun);--sg:var(--co);--fr:var(--co);--dr:var(--rosa)"/>
+<text class="sign s" x="450" y="234">TACOS</text>
+<text class="sign s" x="661" y="223">CAFÉ</text>
+<text class="sign s" x="1134" y="230">DENTAL</text>
+<text class="sign s" x="1350" y="219" data-i="roof">TECHOS</text>
+<text class="sign" x="900" y="194" data-i="sign">TU NEGOCIO</text>
+<path d="M962 277l14-9 14 9" fill="none" stroke="#fff" stroke-width="1.5"/>
+<rect x="952" y="277" width="48" height="17" rx="2" fill="#fff"/>
+<text class="dsign" x="976" y="289" data-i="open">ABIERTO</text>
+<g style="fill:var(--lamp)"><circle cx="540" cy="262" r="40"/><circle cx="1250" cy="262" r="40"/></g>
+<g style="fill:var(--pole)"><rect x="537" y="262" width="6" height="108"/><rect x="524" y="246" width="32" height="14" rx="5"/><rect x="1247" y="262" width="6" height="108"/><rect x="1234" y="246" width="32" height="14" rx="5"/></g>
+<g style="fill:var(--sun)"><rect x="530" y="258" width="20" height="5" rx="2"/><rect x="1240" y="258" width="20" height="5" rx="2"/></g>
+<path d="M792 370l4-20h24l4 20Z" style="fill:var(--pole)"/>
+<g style="fill:var(--leaf)"><ellipse cx="800" cy="338" rx="9" ry="16" transform="rotate(-20 800 338)"/><ellipse cx="816" cy="336" rx="9" ry="17" transform="rotate(22 816 336)"/><ellipse cx="808" cy="330" rx="8" ry="18"/></g>
+<rect y="370" width="1800" height="30" style="fill:var(--walk)"/>
+<rect y="370" width="1800" height="4" style="fill:var(--curb)"/>
+<ellipse cx="1136" cy="371" rx="96" ry="4" fill="#000" opacity=".18"/>
+<use href="#van" x="1034" y="278" width="204" height="92"/>
+<ellipse cx="900" cy="142" rx="22" ry="4.5" fill="#000" opacity=".22"/>
+<ellipse class="ring" cx="900" cy="142" rx="24" ry="6"/>
+<ellipse class="ring" cx="900" cy="142" rx="24" ry="6"/>
+<g class="pin"><use href="#pin" x="863" y="29" width="74" height="113"/></g>
+</svg>
+</div>
+<div class="card">
+<p class="cl"><svg aria-hidden="true"><use href="#pin"/></svg><span data-i="cl">Así te verán en Google (ejemplo)</span></p>
+<p class="cn" data-i="cn">Tu negocio</p>
+<p class="cm" data-i="cm">Restauración y techos en Dallas</p>
+<p class="cs" data-i="cs"><b>Abierto las 24 horas</b></p>
+<p class="cm" data-i="ca">Atiende todo Dallas–Fort Worth</p>
+<div class="chips"><span data-i="c1">Llamar</span><span data-i="c2">Pedir cotización</span><span data-i="c3">Sitio web</span></div>
+</div>
+</section>
+
+<style>
+.aud{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media (max-width:860px){.aud{grid-template-columns:minmax(0,1fr)}}
+.aud article{display:grid;align-content:start;gap:10px;padding:clamp(22px,3vw,32px);border-radius:22px;background:var(--tint)}
+.aud svg{display:block;width:100%;height:auto;max-height:150px;margin-bottom:8px}
+.aud .who{color:var(--mute)}
+.aud .goal{font-weight:700}
+.aud .ok{margin-top:8px}
+</style>
+<section class="band" id="para-quien" aria-labelledby="a-h">
+<div class="wrap">
+<div class="head">
+<h2 id="a-h" data-i="aH">Para negocios locales y para contratistas</h2>
+<p data-i="aP">Una panadería y una empresa de techos necesitan cosas distintas en internet. Armamos lo que tu tipo de negocio necesita para conseguir clientes.</p>
+</div>
+<div class="aud">
+<article>
+<svg viewBox="0 0 300 120" aria-hidden="true"><rect y="112" width="300" height="8" style="fill:var(--tint2)"/><use href="#shop" x="96" y="17" width="108" height="96" style="color:var(--f1);--aw:var(--sun);--sg:var(--front);--fr:var(--pole);--dr:var(--rosa)"/></svg>
+<h3 data-i="a1t">Negocios locales</h3>
+<p class="who" data-i="a1w">Restaurantes, tiendas, consultorios, talleres y estéticas.</p>
+<p class="goal" data-i="a1g">Que te encuentren cerca y te escriban por WhatsApp.</p>
+<ul class="ok"><li data-i="a1a">Perfil de Google con horarios, fotos y reseñas</li><li data-i="a1b">Sitio web con tu menú, catálogo o servicios</li><li data-i="a1c">Pedidos y citas por WhatsApp</li><li data-i="a1d">Sistema de inventario y punto de venta</li></ul>
+</article>
+<article>
+<svg viewBox="0 0 300 120" aria-hidden="true"><rect y="112" width="300" height="8" style="fill:var(--tint2)"/><ellipse cx="150" cy="113" rx="86" ry="3" fill="#000" opacity=".15"/><use href="#van" x="62" y="33" width="176" height="79"/></svg>
+<h3 data-i="a2t">Contratistas y servicios</h3>
+<p class="who" data-i="a2w">Restauración, techos, remodelación, plomería, aire acondicionado y limpieza.</p>
+<p class="goal" data-i="a2g">Que te llamen a ti primero cuando alguien necesita una cotización o tiene una emergencia.</p>
+<ul class="ok"><li data-i="a2a">Perfil de Google con las ciudades que cubres, sin mostrar tu domicilio</li><li data-i="a2b">Sitio web con botón de llamada y formulario de cotización o inspección gratis</li><li data-i="a2c">Galería de trabajos con fotos de antes y después</li><li data-i="a2d">Sistema para dar seguimiento a cotizaciones, trabajos y fotos de obra</li></ul>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(32px,4.5vw,56px)}
+.head p{max-width:54ch;color:var(--mute)}
+@media (max-width:780px){.head{grid-template-columns:minmax(0,1fr)}}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 28px}
+@media (max-width:1080px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+.tile{aspect-ratio:4/3;margin-bottom:20px;border-radius:18px;background:var(--tint)}
+.tile svg{display:block;width:100%;height:100%}
+@media (max-width:560px){.tile{aspect-ratio:16/9}}
+.svc p{margin-top:8px;color:var(--mute)}
+.svc ul{display:grid;gap:6px;margin:14px 0 0;padding:0;list-style:none;font-size:16px}
+.svc li{display:flex;gap:10px}
+.svc li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--mark)}
+</style>
+<section class="band" id="servicios" aria-labelledby="s-h">
+<div class="wrap">
+<div class="head">
+<h2 id="s-h" data-i="sH">Todo lo que tu negocio necesita en internet</h2>
+<p data-i="sP">Contrata un servicio o los cuatro. Todo se conecta: tu perfil de Google lleva a tu sitio web, y tu sitio web a tu WhatsApp.</p>
+</div>
+<div class="svc">
+<article>
+<div class="tile"><svg viewBox="0 0 240 180" aria-hidden="true">
+<ellipse cx="122" cy="158" rx="88" ry="8" fill="#000" opacity=".07"/>
+<path d="M34 46l60-12v112l-60 12Z" style="fill:var(--card)"/>
+<path d="M94 34l58 12v112l-58-12Z" style="fill:var(--tint2)"/>
+<path d="M152 46l56-12v112l-56 12Z" style="fill:var(--card)"/>
+<path d="M34 118c34-18 58 14 92-2s52-34 82-26" fill="none" style="stroke:var(--sun)" stroke-width="8" stroke-linecap="round"/>
+<path d="M62 40v112M182 40v112" fill="none" style="stroke:var(--tint2)" stroke-width="5"/>
+<ellipse cx="123" cy="103" rx="14" ry="4" fill="#000" opacity=".2"/>
+<use href="#pin" x="95" y="18" width="56" height="86"/>
+</svg></div>
+<h3 data-i="s1t">Registro en Google</h3>
+<p data-i="s1d">Damos de alta y verificamos tu negocio en Google Maps y en el buscador, con tus horarios, fotos y teléfono.</p>
+<ul><li data-i="s1a">Alta y verificación</li><li data-i="s1b">Fotos, horarios y áreas de servicio</li><li data-i="s1c">Cómo pedir reseñas a tus clientes</li></ul>
+</article>
+<article>
+<div class="tile"><svg viewBox="0 0 240 180" aria-hidden="true">
+<ellipse cx="120" cy="160" rx="92" ry="7" fill="#000" opacity=".07"/>
+<rect x="24" y="26" width="192" height="130" rx="10" style="fill:var(--card)"/>
+<path d="M24 36a10 10 0 0 1 10-10h172a10 10 0 0 1 10 10v12H24Z" style="fill:var(--mark)"/>
+<g style="fill:var(--card)" opacity=".75"><circle cx="38" cy="37" r="3.5"/><circle cx="50" cy="37" r="3.5"/><circle cx="62" cy="37" r="3.5"/></g>
+<use href="#shop" x="38" y="62" width="88" height="78" style="color:var(--f1);--aw:var(--sun);--sg:var(--front);--fr:var(--pole);--dr:var(--rosa)"/>
+<rect x="138" y="66" width="62" height="10" rx="4" style="fill:var(--ink)"/>
+<rect x="138" y="84" width="54" height="7" rx="3" style="fill:var(--mute)" opacity=".45"/>
+<rect x="138" y="97" width="46" height="7" rx="3" style="fill:var(--mute)" opacity=".45"/>
+<rect x="138" y="118" width="56" height="20" rx="10" style="fill:var(--sun)"/>
+</svg></div>
+<h3 data-i="s2t">Sitios web</h3>
+<p data-i="s2d">Una página profesional que se ve bien en el celular, con tu WhatsApp a un toque.</p>
+<ul><li data-i="s2a">Diseño a la medida</li><li data-i="s2b">Botón de llamada y formulario de cotización</li><li data-i="s2c">Lo básico para que Google te encuentre</li></ul>
+</article>
+<article>
+<div class="tile"><svg viewBox="0 0 240 180" aria-hidden="true">
+<ellipse cx="120" cy="160" rx="86" ry="7" fill="#000" opacity=".07"/>
+<rect x="30" y="26" width="180" height="128" rx="14" style="fill:var(--pole)"/>
+<rect x="40" y="36" width="160" height="108" rx="6" style="fill:var(--card)"/>
+<rect x="52" y="48" width="60" height="8" rx="4" style="fill:var(--ink)"/>
+<g style="fill:var(--mark)"><rect x="54" y="98" width="16" height="34" rx="3"/><rect x="76" y="84" width="16" height="48" rx="3"/></g>
+<rect x="98" y="66" width="16" height="66" rx="3" style="fill:var(--rosa)"/>
+<g style="fill:var(--tint2)"><rect x="128" y="50" width="58" height="12" rx="4"/><rect x="128" y="70" width="58" height="12" rx="4"/><rect x="128" y="90" width="58" height="12" rx="4"/><rect x="128" y="110" width="58" height="12" rx="4"/></g>
+<g style="fill:var(--mark)"><circle cx="136" cy="56" r="3"/><circle cx="136" cy="76" r="3"/><circle cx="136" cy="96" r="3"/><circle cx="136" cy="116" r="3"/></g>
+</svg></div>
+<h3 data-i="s3t">Sistemas a la medida</h3>
+<p data-i="s3d">Programas para llevar el control de tu negocio, hechos a la forma en que trabajas.</p>
+<ul><li data-i="s3a">Inventario y punto de venta</li><li data-i="s3b">Cotizaciones y seguimiento de trabajos</li><li data-i="s3c">Citas, clientes y reportes</li></ul>
+</article>
+<article>
+<div class="tile"><svg viewBox="0 0 240 180" aria-hidden="true">
+<ellipse cx="128" cy="166" rx="52" ry="6" fill="#000" opacity=".07"/>
+<rect x="90" y="12" width="78" height="150" rx="16" style="fill:var(--pole)"/>
+<rect x="96" y="20" width="66" height="134" rx="11" style="fill:var(--card)"/>
+<path d="M96 31a11 11 0 0 1 11-11h44a11 11 0 0 1 11 11v15H96Z" style="fill:var(--mark)"/>
+<g style="fill:var(--tint2)"><rect x="104" y="56" width="50" height="22" rx="6"/><rect x="104" y="84" width="50" height="22" rx="6"/></g>
+<g style="fill:var(--sun)"><rect x="108" y="61" width="12" height="12" rx="3"/><rect x="108" y="89" width="12" height="12" rx="3"/></g>
+<rect x="104" y="124" width="50" height="20" rx="10" style="fill:var(--sun)"/>
+<path d="M36 52h46a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H52l-10 9v-9h-6a8 8 0 0 1-8-8V60a8 8 0 0 1 8-8Z" style="fill:var(--card)"/>
+<rect x="38" y="62" width="40" height="6" rx="3" style="fill:var(--ink)" opacity=".8"/>
+<rect x="38" y="74" width="28" height="6" rx="3" style="fill:var(--mute)" opacity=".5"/>
+<circle cx="166" cy="18" r="11" style="fill:var(--rosa)"/>
+</svg></div>
+<h3 data-i="s4t">Apps</h3>
+<p data-i="s4d">Apps para Android y iPhone, para tus clientes o para tu equipo.</p>
+<ul><li data-i="s4a">Pedidos y reservaciones</li><li data-i="s4b">Fotos y reportes de tus técnicos en campo</li><li data-i="s4c">Avisos al celular</li></ul>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.proc{background:light-dark(#ffc62b,#29230e)}
+.proc .head p{color:inherit}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:0;padding:0;list-style:none}
+.steps::before{content:"";position:absolute;left:29px;right:calc(25% - 50px);top:26px;height:6px;border-radius:3px;background:var(--mark)}
+.steps li{position:relative}
+.dot{position:relative;z-index:1;display:grid;place-items:center;width:58px;height:58px;margin-bottom:18px;border:6px solid var(--mark);border-radius:50%;background:var(--card);color:var(--mark);font:800 22px/1 var(--f);font-stretch:112%}
+.steps li:last-child .dot{border-color:var(--rosa);background:var(--rosa);color:#fff}
+.steps p{max-width:34ch;margin-top:8px}
+@media (max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:26px}.steps::before{display:none}.steps li{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:18px}.steps li::before{content:"";position:absolute;left:26px;top:29px;bottom:-55px;width:6px;background:var(--mark)}.steps li:last-child::before{display:none}.dot{grid-row:span 2;margin:0}.steps h3{align-self:end;padding-top:4px}.steps p{margin-top:6px}}
+</style>
+<section class="band proc" id="proceso" aria-labelledby="p-h">
+<div class="wrap">
+<div class="head">
+<h2 id="p-h" data-i="pH">Cuatro pasos, de la primera plática al lanzamiento</h2>
+<p data-i="pP">Siempre sabes qué sigue, cuánto cuesta y cuándo estará listo.</p>
+</div>
+<ol class="steps">
+<li><span class="dot" aria-hidden="true">1</span><h3 data-i="p1t">Platicamos</h3><p data-i="p1d">Nos cuentas de tu negocio por WhatsApp, por llamada o en persona. No cuesta nada.</p></li>
+<li><span class="dot" aria-hidden="true">2</span><h3 data-i="p2t">Te enviamos una propuesta</h3><p data-i="p2d">Precio fijo, fechas y todo lo que incluye, por escrito.</p></li>
+<li><span class="dot" aria-hidden="true">3</span><h3 data-i="p3t">Diseñamos y construimos</h3><p data-i="p3d">Te mostramos avances y ajustamos hasta que te guste.</p></li>
+<li><span class="dot" aria-hidden="true">4</span><h3 data-i="p4t">Lanzamos y te acompañamos</h3><p data-i="p4d">Lo publicamos, te enseñamos a usarlo y le damos mantenimiento.</p></li>
+</ol>
+</div>
+</section>
+
+<style>
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px}
+@media (max-width:720px){.work{grid-template-columns:minmax(0,1fr)}}
+.art{aspect-ratio:16/9;margin-bottom:18px;overflow:hidden;border-radius:18px;background:var(--tint)}
+.art svg{display:block;width:100%;height:100%}
+.kind{margin-top:6px;font-size:14px;font-weight:700;color:var(--mark)}
+.work .d{max-width:60ch;margin-top:8px;color:var(--mute)}
+</style>
+<section class="band" id="proyectos" aria-labelledby="w-h">
+<div class="wrap">
+<div class="head">
+<h2 id="w-h" data-i="wH">Proyectos en los que hemos trabajado</h2>
+<p data-i="wP">Trabajo real en plataformas, sitios web, sistemas, apps y Google, en México, Estados Unidos y Sudamérica.</p>
+</div>
+<div class="work">
+<article>
+<div class="art"><svg viewBox="0 0 320 180" aria-hidden="true">
+<rect x="98" y="34" width="150" height="118" rx="12" style="fill:var(--tint2)" transform="rotate(-7 173 93)"/>
+<rect x="88" y="28" width="150" height="124" rx="12" style="fill:var(--card);stroke:var(--mark)" stroke-width="3"/>
+<rect x="106" y="46" width="98" height="9" rx="4" style="fill:var(--mark)"/>
+<rect x="106" y="61" width="72" height="9" rx="4" style="fill:var(--mark)" opacity=".35"/>
+<g fill="none" style="stroke:var(--mark)" stroke-width="3"><circle cx="113" cy="90" r="7"/><circle cx="113" cy="134" r="7"/></g>
+<circle cx="113" cy="112" r="7" style="fill:var(--mark)"/>
+<g style="fill:var(--mark)" opacity=".3"><rect x="128" y="86" width="64" height="8" rx="4"/><rect x="128" y="130" width="52" height="8" rx="4"/></g>
+<rect x="128" y="108" width="80" height="8" rx="4" style="fill:var(--mark)" opacity=".75"/>
+<circle cx="236" cy="34" r="20" style="fill:var(--mark)"/>
+<path d="M227 34l6 6 12-13" fill="none" style="stroke:var(--card)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg></div>
+<h3>ENARM360</h3>
+<p class="kind" data-i="w1k">Plataforma web</p>
+<p class="d" data-i="w1d">Plataforma para que médicos preparen el ENARM, el examen nacional de residencias médicas. Desarrollamos su backend.</p>
+</article>
+<article>
+<div class="art"><svg viewBox="0 0 320 180" aria-hidden="true">
+<path d="M0 44H320M0 98H320M0 150H320M58 0V180M146 0V180M236 0V180" style="stroke:var(--card)" stroke-width="7"/>
+<path d="M-10 168C70 140 120 96 180 80S280 40 330 28" fill="none" style="stroke:var(--mark)" stroke-width="12" opacity=".22"/>
+<circle cx="190" cy="104" r="62" fill="none" style="stroke:var(--mark)" stroke-width="2" opacity=".25"/>
+<circle cx="190" cy="104" r="36" fill="none" style="stroke:var(--mark)" stroke-width="2" opacity=".5"/>
+<ellipse cx="190" cy="105" rx="12" ry="3.5" fill="#000" opacity=".2"/>
+<use href="#pin" x="166" y="32" width="48" height="74"/>
+</svg></div>
+<h3 data-i="w2t">Restauración en Dallas–Fort Worth</h3>
+<p class="kind" data-i="w2k">Sitios web y Google</p>
+<p class="d" data-i="w2d">Presencia web y en Google Maps en el sector de restauración por agua, fuego y moho en Dallas–Fort Worth, Texas.</p>
+</article>
+<article>
+<div class="art"><svg viewBox="0 0 320 180" aria-hidden="true">
+<path d="M160 90 72 48M160 90l88-42M160 90l-88 46M160 90l88 46" fill="none" style="stroke:var(--mark)" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<rect x="132" y="56" width="56" height="70" rx="8" style="fill:var(--mark)"/>
+<g style="fill:var(--card)" opacity=".7"><rect x="142" y="68" width="36" height="6" rx="3"/><rect x="142" y="84" width="36" height="6" rx="3"/><rect x="142" y="100" width="36" height="6" rx="3"/></g>
+<circle cx="172" cy="116" r="3" style="fill:var(--sun)"/>
+<use href="#school" x="44" y="22" width="56" height="52"/>
+<use href="#school" x="220" y="22" width="56" height="52"/>
+<use href="#school" x="44" y="112" width="56" height="52"/>
+<use href="#school" x="220" y="112" width="56" height="52"/>
+</svg></div>
+<h3 data-i="w3t">Sistemas para escuelas</h3>
+<p class="kind" data-i="w3k">Sistemas a la medida</p>
+<p class="d" data-i="w3d">Sistemas web con Java y Spring Boot implementados en escuelas de Sudamérica.</p>
+</article>
+<article>
+<div class="art"><svg viewBox="0 0 320 180" aria-hidden="true">
+<g transform="rotate(-8 128 92)">
+<rect x="88" y="18" width="80" height="150" rx="14" style="fill:var(--mark)"/>
+<rect x="94" y="26" width="68" height="134" rx="9" style="fill:var(--card)"/>
+<rect x="102" y="38" width="52" height="58" rx="8" style="fill:var(--sun)"/>
+<circle cx="128" cy="67" r="11" style="fill:var(--card)" opacity=".75"/>
+<g style="fill:var(--mark)" opacity=".35"><rect x="104" y="112" width="48" height="8" rx="4"/><rect x="104" y="128" width="34" height="8" rx="4"/></g>
+</g>
+<g transform="rotate(7 200 92)">
+<rect x="160" y="18" width="80" height="150" rx="14" style="fill:var(--pole)"/>
+<rect x="166" y="26" width="68" height="134" rx="9" style="fill:var(--card)"/>
+<g style="fill:var(--tint2)"><rect x="172" y="44" width="26" height="30" rx="5"/><rect x="202" y="44" width="26" height="30" rx="5"/><rect x="172" y="80" width="26" height="30" rx="5"/></g>
+<rect x="202" y="80" width="26" height="30" rx="5" style="fill:var(--mark)"/>
+<rect x="174" y="128" width="52" height="16" rx="8" style="fill:var(--rosa)"/>
+</g>
+</svg></div>
+<h3 data-i="w4t">Apps móviles</h3>
+<p class="kind">Apps</p>
+<p class="d" data-i="w4d">Apps para Android y iPhone, diseñadas y programadas por nosotros.</p>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.price{background:var(--co);color:#fff}
+.price .head p{color:rgb(255 255 255/.86)}
+.price :focus-visible{outline-color:var(--sun)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:stretch}
+@media (max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.pack{display:grid;gap:24px;padding:clamp(22px,3vw,36px);border-radius:22px;background:var(--card);color:var(--ink)}
+.pack :focus-visible{outline-color:var(--rosa)}
+.ok{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.ok li{display:flex;gap:12px}
+.ok li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.8 10.4l2.8 2.8 5.6-6' fill='none' stroke='%23121528' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.pack hr{margin:0;border:0;border-top:1px solid var(--line)}
+.quote{display:flex;flex-direction:column;padding:clamp(22px,3vw,36px);border:1px solid rgb(255 255 255/.3);border-radius:22px}
+.quote .ok{margin-bottom:28px}
+.qend{display:grid;justify-items:start;gap:16px;margin-top:auto;padding-top:24px;border-top:1px solid rgb(255 255 255/.3);font-weight:600}
+</style>
+<section class="band price" id="cotizacion" aria-labelledby="pr-h">
+<div class="wrap">
+<div class="head">
+<h2 id="pr-h" data-i="prH">Cotiza gratis por WhatsApp</h2>
+<p data-i="prP">Cada negocio necesita algo distinto. Cuéntanos qué necesitas y te enviamos un precio fijo por escrito.</p>
+</div>
+<div class="pgrid">
+<div class="pack">
+<div>
+<h3 data-i="k1t">Tu sitio web incluye</h3>
+<ul class="ok"><li data-i="k1a">Diseño a la medida de tu negocio</li><li data-i="k1b">Se adapta a celular, tablet y computadora</li><li data-i="k1c">Botón de WhatsApp y formulario de contacto</li><li data-i="k1d">Conexión con tu dominio</li><li data-i="k1e">Lo básico para aparecer en Google (SEO)</li></ul>
+</div>
+<hr>
+<div>
+<h3 data-i="k2t">Mantenimiento mensual</h3>
+<ul class="ok"><li data-i="k2a">Hosting y certificado de seguridad (SSL)</li><li data-i="k2b">Cambios pequeños cada mes</li><li data-i="k2c">Respaldos y actualizaciones</li><li data-i="k2d">Soporte por WhatsApp</li></ul>
+</div>
+</div>
+<div class="quote">
+<h3 data-i="qH">Para cotizarte, cuéntanos</h3>
+<ul class="ok"><li data-i="r1">Qué hace tu negocio y en qué ciudad está</li><li data-i="r2">Qué necesitas: sitio web, Google, app o sistema</li><li data-i="r3">Si ya tienes logo, dominio o redes sociales</li><li data-i="r4">Para cuándo lo necesitas</li></ul>
+<div class="qend">
+<p data-i="qN">La cotización es gratis y sin compromiso.</p>
+<a class="btn sun" data-wa="q" href="https://wa.me/19452093095" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#chat"/></svg><span data-i="cta">Cotizar por WhatsApp</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px 64px;align-items:start}
+@media (min-width:901px){.side{position:sticky;top:100px}}
+@media (max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
+.side p{max-width:40ch;margin:14px 0 22px;color:var(--mute)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa details:first-child{border-top:1px solid var(--line)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:14px 0;font-size:18px;font-weight:700;line-height:1.3;cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tint);color:var(--mark);font:700 22px/1 var(--f)}
+.qa details[open] summary::after{content:"−"}
+.qa details p{max-width:64ch;padding:0 0 20px;color:var(--mute)}
+</style>
+<section class="band" id="preguntas" aria-labelledby="f-h">
+<div class="wrap faq">
+<div class="side">
+<h2 id="f-h" data-i="fH">Preguntas frecuentes</h2>
+<p data-i="fP">¿Tienes otra duda? Escríbenos y te respondemos por WhatsApp.</p>
+<a class="btn co" data-wa="ask" href="https://wa.me/19452093095" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#chat"/></svg><span data-i="ask">Preguntar por WhatsApp</span></a>
+</div>
+<div class="qa">
+<details open><summary data-i="x1">¿Cuánto tarda en estar listo mi sitio web?</summary><p data-i="y1">Normalmente entre una y tres semanas, desde que nos envías tus textos y fotos. Para apps y sistemas, las fechas vienen en la propuesta.</p></details>
+<details><summary data-i="x2">¿Me garantizan salir en primer lugar en Google?</summary><p data-i="y2">Nadie puede garantizarlo honestamente. Lo que sí hacemos es dejar tu perfil completo, verificado y al día, que es lo que más ayuda a que te encuentren los clientes cercanos.</p></details>
+<details><summary data-i="x3">¿Cuánto cuesta el perfil de Google?</summary><p data-i="y3">Tener un Perfil de Negocio en Google es gratis. Lo que cotizamos es nuestro trabajo: darlo de alta, verificarlo y dejarlo completo.</p></details>
+<details><summary data-i="x4">¿Necesito tener un dominio?</summary><p data-i="y4">No. Te ayudamos a elegir y registrar uno, como tunegocio.com o tunegocio.mx. El costo anual del dominio se paga aparte.</p></details>
+<details><summary data-i="x5">¿Trabajan con negocios fuera de Montemorelos?</summary><p data-i="y5">Sí. Trabajamos en línea con negocios de todo México y de Estados Unidos, en español o en inglés.</p></details>
+<details><summary data-i="x6">¿Trabajan con contratistas que no tienen local?</summary><p data-i="y6">Sí. Configuramos tu perfil de Google como negocio de área de servicio: aparecen las ciudades que cubres sin publicar tu domicilio.</p></details>
+</div>
+</div>
+</section>
+
+<style>
+.contact{background:var(--tint)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px 64px;align-items:start}
+@media (max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.lead{max-width:48ch;margin-top:14px;color:var(--mute)}
+.info{display:grid;gap:14px;margin:28px 0 0;padding:0;list-style:none}
+.info li{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:center;gap:14px}
+.ic{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--card);color:var(--mark)}
+.ic svg{width:24px;height:24px}
+.info small{display:block;font-size:14px;color:var(--mute)}
+.info .v{font-weight:700;overflow-wrap:anywhere}
+#form{display:grid;gap:16px;padding:clamp(20px,3vw,32px);border-radius:22px;background:var(--card)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+.fld{display:grid;gap:6px}
+.fld label{font-size:15px;font-weight:700}
+.fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:11px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px/1.4 var(--f)}
+.fld textarea{min-height:128px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--mark)}
+.send{display:flex;flex-wrap:wrap;gap:12px}
+#f-status{min-height:1.5em;font-size:15px}
+#f-status[data-s=err]{color:var(--rosa);font-weight:700}
+</style>
+<section class="band contact" id="contacto" aria-labelledby="c-h">
+<div class="wrap cgrid">
+<div>
+<h2 id="c-h" data-i="cH">Cuéntanos de tu negocio</h2>
+<p class="lead" data-i="cP">Llena el formulario y se abrirá WhatsApp con tu mensaje listo para enviar. También puedes escribirnos directo.</p>
+<ul class="info">
+<li><span class="ic"><svg aria-hidden="true"><use href="#chat"/></svg></span><div><small>WhatsApp</small><a class="v" data-wa="q" href="https://wa.me/19452093095" target="_blank" rel="noopener">+1 (945) 209-3095</a></div></li>
+<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><div><small data-i="iE">Correo</small><a class="v" href="mailto:joshuabejaranog21@gmail.com">joshuabejaranog21@gmail.com</a></div></li>
+<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span><div><small data-i="iL">Ubicación</small><span class="v" data-i="loc">Montemorelos, Nuevo León, México</span></div></li>
+</ul>
+</div>
+<form id="form" novalidate>
+<div class="two">
+<div class="fld"><label for="f-name" data-i="l1">Tu nombre</label><input id="f-name" name="name" autocomplete="name" required></div>
+<div class="fld"><label for="f-biz" data-i="l2">Nombre de tu negocio</label><input id="f-biz" name="business" autocomplete="organization"></div>
+</div>
+<div class="fld"><label for="f-need" data-i="l3">¿Qué necesitas?</label><select id="f-need" name="need"><option data-i="o1">Sitio web</option><option data-i="o2">Registro en Google</option><option data-i="o3">Sistema a la medida</option><option data-i="o4">App</option><option data-i="o5">Aún no lo sé</option></select></div>
+<div class="fld"><label for="f-msg" data-i="l4">Mensaje</label><textarea id="f-msg" name="message" rows="4" required placeholder="Ej.: Tengo una panadería y quiero que me encuentren en Google." data-ia="placeholder:ph4"></textarea></div>
+<div class="send">
+<a class="btn co" id="send-wa" href="https://wa.me/19452093095" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#chat"/></svg><span data-i="sw">Enviar por WhatsApp</span></a>
+<a class="btn ghost" id="send-mail" href="mailto:joshuabejaranog21@gmail.com"><span data-i="sm">Enviar por correo</span></a>
+</div>
+<p id="f-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+
+<style>
+.foot{padding-block:56px 32px;background:var(--co);color:#fff}
+.foot :focus-visible{outline-color:var(--sun)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+@media (max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.foot .brand{display:inline-flex}
+.foot p{max-width:42ch;margin-top:14px;color:rgb(255 255 255/.84)}
+.fh{margin-bottom:12px;font-size:16px;font-stretch:100%;letter-spacing:0}
+.foot ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.foot ul a{text-decoration:none;overflow-wrap:anywhere}
+.foot ul a:hover{text-decoration:underline}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:44px;padding-top:20px;border-top:1px solid rgb(255 255 255/.22);font-size:14px}
+.legal p{max-width:none;margin:0;color:rgb(255 255 255/.75)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:15;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--rosa);color:#fff;box-shadow:0 5px 0 rgb(0 0 0/.2)}
+.fab svg{width:28px;height:28px}
+.fab:focus-visible{outline-color:var(--ink)}
+@media (max-width:600px){.foot{padding-bottom:104px}}
+</style>
+<footer class="band foot">
+<div class="wrap">
+<div class="fgrid">
+<div>
+<a class="brand" href="#main"><svg aria-hidden="true"><use href="#mk"/></svg>LBJ Dev</a>
+<p data-i="ft">Sitios web, apps, sistemas a la medida y registro en Google para negocios locales y contratistas en México y Estados Unidos.</p>
+</div>
+<div>
+<h2 class="fh" data-i="fh1">Sitio</h2>
+<ul><li><a href="#servicios" data-i="n1">Servicios</a></li><li><a href="#proceso" data-i="np">Proceso</a></li><li><a href="#proyectos" data-i="n2">Proyectos</a></li><li><a href="#cotizacion" data-i="n3">Cotización</a></li><li><a href="#preguntas" data-i="nf">Preguntas</a></li><li><a href="#contacto" data-i="n4">Contacto</a></li></ul>
+</div>
+<div>
+<h2 class="fh" data-i="n4">Contacto</h2>
+<ul><li><a data-wa="q" href="https://wa.me/19452093095" target="_blank" rel="noopener">+1 (945) 209-3095</a></li><li><a href="mailto:joshuabejaranog21@gmail.com">joshuabejaranog21@gmail.com</a></li><li data-i="loc">Montemorelos, Nuevo León, México</li></ul>
+</div>
+</div>
+<div class="legal"><p>© <span id="yr">2026</span> LBJ Dev</p><p data-i="leg">Google y Google Maps son marcas de Google LLC. No estamos afiliados a Google.</p></div>
+</div>
+</footer>
+<a class="fab" data-wa="q" href="https://wa.me/19452093095" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-ia="aria-label:fabL"><svg aria-hidden="true"><use href="#chat"/></svg></a>
+
+<script>
+{
+const WA="19452093095",WAS="+1 (945) 209-3095",MAIL="joshuabejaranog21@gmail.com";
+const EN={
+skip:"Skip to content",n1:"Services",n2:"Projects",n3:"Quotes",n4:"Contact",np:"Process",nf:"FAQ",
+cta:"Get a quote on WhatsApp",menuL:"Open menu",langL:"Language",fabL:"Message us on WhatsApp",
+metaD:"Websites, apps, custom software and Google Maps listings for local businesses and contractors in Mexico and the U.S.",
+h1:"We put your business online and on Google.",
+hp:"We build websites, apps and custom software, and get your business on Google Maps. For local shops and for contractors like restoration and roofing companies.",
+see:"See services",f1:"Free quotes",f2:"Fixed prices, in writing",f3:"In English or Spanish, in Mexico and the U.S.",
+cl:"How you’ll look on Google (example)",cn:"Your business",cm:"Restoration and roofing in Dallas",cs:"<b>Open 24 hours</b>",ca:"Serves all of Dallas–Fort Worth",
+c1:"Call",c2:"Request a quote",c3:"Website",sign:"YOUR BUSINESS",open:"OPEN",roof:"ROOFING",
+aH:"For local businesses and for contractors",aP:"A bakery and a roofing company need different things online. We set up what your kind of business needs to win customers.",
+a1t:"Local businesses",a1w:"Restaurants, shops, clinics, repair shops and salons.",a1g:"Get found nearby and get messages on WhatsApp.",
+a1a:"Google profile with hours, photos and reviews",a1b:"Website with your menu, catalog or services",a1c:"Orders and appointments over WhatsApp",a1d:"Inventory and point-of-sale software",
+a2t:"Contractors and home services",a2w:"Restoration, roofing, remodeling, plumbing, HVAC and cleaning.",a2g:"Be the company people call first when they need a quote or have an emergency.",
+a2a:"Google profile with the cities you serve, without showing your home address",a2b:"Website with a call button and a free quote or inspection form",a2c:"Project gallery with before and after photos",a2d:"Software to track quotes, jobs and job-site photos",
+sH:"Everything your business needs online",
+sP:"Hire us for one service or all four. They work together: your Google profile leads to your website, and your website to your WhatsApp.",
+s1t:"Google Business Profile",s1d:"We set up and verify your business on Google Maps and Search, with your hours, photos and phone number.",
+s1a:"Setup and verification",s1b:"Photos, hours and service areas",s1c:"How to ask customers for reviews",
+s2t:"Websites",s2d:"A professional site that looks great on phones, with your WhatsApp one tap away.",
+s2a:"Custom design",s2b:"Call button and quote form",s2c:"Search basics so Google can find you",
+s3t:"Custom software",s3d:"Software to run your business, built around the way you work.",
+s3a:"Inventory and point of sale",s3b:"Quotes and job tracking",s3c:"Appointments, customers and reports",
+s4t:"Apps",s4d:"Android and iPhone apps for your customers or your team.",
+s4a:"Orders and bookings",s4b:"Photos and reports from your crews in the field",s4c:"Push notifications",
+pH:"Four steps from first chat to launch",pP:"You always know what’s next, what it costs and when it will be ready.",
+p1t:"We talk",p1d:"Tell us about your business over WhatsApp, a call or in person. It’s free.",
+p2t:"You get a proposal",p2d:"A fixed price, dates and everything that’s included, in writing.",
+p3t:"We design and build",p3d:"We show you our progress and adjust until you’re happy.",
+p4t:"We launch and support you",p4d:"We publish it, show you how to use it and keep it running.",
+wH:"Projects we’ve worked on",wP:"Real work on platforms, websites, software, apps and Google, across Mexico, the U.S. and South America.",
+w1k:"Web platform",w1d:"A prep platform for doctors taking the ENARM, Mexico’s national medical residency exam. We built its backend.",
+w2t:"Restoration in Dallas–Fort Worth",w2k:"Websites and Google",w2d:"Web presence and Google Maps visibility in the water, fire and mold restoration industry in Dallas–Fort Worth, Texas.",
+w3t:"School systems",w3k:"Custom software",w3d:"Java and Spring Boot web systems deployed at schools in South America.",
+w4t:"Mobile apps",w4d:"Android and iPhone apps, designed and built in-house.",
+prH:"Get a free quote on WhatsApp",prP:"Every business needs something different. Tell us what you need and we’ll send you a fixed price in writing.",
+k1t:"Your website includes",k1a:"Custom design for your business",k1b:"Works on phones, tablets and computers",k1c:"WhatsApp button and contact form",k1d:"Connected to your domain",k1e:"Search basics for Google (SEO)",
+k2t:"Monthly maintenance",k2a:"Hosting and security certificate (SSL)",k2b:"Small changes every month",k2c:"Backups and updates",k2d:"Support on WhatsApp",
+qH:"To quote you, tell us",r1:"What your business does and where it is",r2:"What you need: website, Google profile, app or software",r3:"Whether you already have a logo, domain or social media",r4:"When you need it",qN:"Quotes are free, with no obligation.",
+fH:"Common questions",fP:"Something else on your mind? Message us and we’ll answer on WhatsApp.",ask:"Ask on WhatsApp",
+x1:"How long does a website take?",y1:"Usually one to three weeks from when you send us your text and photos. For apps and software, the dates are in the proposal.",
+x2:"Can you guarantee I’ll show up first on Google?",y2:"No one can honestly guarantee that. What we do is make your profile complete, verified and up to date, which is what helps nearby customers find you most.",
+x3:"How much does the Google profile cost?",y3:"A Google Business Profile itself is free. What we quote is our work: setting it up, verifying it and completing it.",
+x4:"Do I need a domain name?",y4:"No. We help you choose and register one, like yourbusiness.com. The domain’s yearly fee is paid separately.",
+x5:"Do you work with businesses outside Montemorelos?",y5:"Yes. We work online with businesses across Mexico and the U.S., in English or Spanish.",
+x6:"Do you work with contractors who don’t have a storefront?",y6:"Yes. We set up your Google profile as a service-area business, so it shows the cities you cover without publishing your address.",
+cH:"Tell us about your business",cP:"Fill in the form and WhatsApp opens with your message ready to send. You can also reach us directly.",
+iE:"Email",iL:"Location",loc:"Montemorelos, Nuevo León, Mexico",
+l1:"Your name",l2:"Business name",l3:"What do you need?",l4:"Message",
+o1:"Website",o2:"Google Business Profile",o3:"Custom software",o4:"App",o5:"Not sure yet",
+ph4:"E.g., I run a bakery and want people to find me on Google.",sw:"Send on WhatsApp",sm:"Send by email",
+ft:"Websites, apps, custom software and Google profiles for local businesses and contractors in Mexico and the U.S.",fh1:"Site",
+leg:"Google and Google Maps are trademarks of Google LLC. We are not affiliated with Google.",
+waMsg:"Hi, I’d like a quote from LBJ Dev.",waAsk:"Hi, I have a question for LBJ Dev.",hi:"Hi, I’m",from:"from",needs:"I need",subj:"Quote request",
+err:"Add your name and a message to send it.",ok:"If WhatsApp or your email didn’t open, message us at",hint:"Ready. Tap “Send on WhatsApp” to send it."
+};
+const ESX={waMsg:"Hola, quiero cotizar un proyecto con LBJ Dev.",waAsk:"Hola, tengo una pregunta para LBJ Dev.",hi:"Hola, soy",from:"de",needs:"Necesito",subj:"Cotización",err:"Escribe tu nombre y un mensaje para enviarlo.",ok:"Si no se abrió WhatsApp o tu correo, escríbenos al",hint:"Listo. Toca «Enviar por WhatsApp» para mandarlo."};
+const all=s=>[...document.querySelectorAll(s)];
+const byId=id=>document.getElementById(id);
+const tN=all("[data-i]"),aN=all("[data-ia]");
+const ES={};
+for(const n of tN)ES[n.dataset.i]=n instanceof SVGElement?n.textContent:n.innerHTML;
+for(const n of aN)for(const p of n.dataset.ia.split(",")){const[a,k]=p.split(":");ES[k]=n.getAttribute(a)}
+Object.assign(ES,ESX);
+let lang="es";
+const t=k=>(lang==="en"?EN[k]:undefined)??ES[k]??"";
+const wa=s=>"https://wa.me/"+WA+"?text="+encodeURIComponent(s);
+const F={n:byId("f-name"),b:byId("f-biz"),s:byId("f-need"),m:byId("f-msg")};
+const sw=byId("send-wa"),sm=byId("send-mail"),st=byId("f-status");
+const need=()=>F.s.options[F.s.selectedIndex]?.textContent||"";
+const body=()=>{const n=F.n.value.trim(),b=F.b.value.trim();return t("hi")+" "+n+(b?" "+t("from")+" "+b:"")+". "+t("needs")+": "+need()+".\n\n"+F.m.value.trim()};
+const compose=()=>{sw.href=wa(body());sm.href="mailto:"+MAIL+"?subject="+encodeURIComponent(t("subj")+": "+need())+"&body="+encodeURIComponent(body())};
+const say=(m,s)=>{st.textContent=m;st.dataset.s=s};
+const setLang=(l,save)=>{
+lang=l==="en"?"en":"es";
+for(const n of tN){const v=t(n.dataset.i);if(n instanceof SVGElement)n.textContent=v;else n.innerHTML=v}
+for(const n of aN)for(const p of n.dataset.ia.split(",")){const[a,k]=p.split(":");n.setAttribute(a,t(k))}
+document.documentElement.lang=lang;
+for(const b of all(".lang button"))b.setAttribute("aria-pressed",String(b.dataset.l===lang));
+for(const a of all("[data-wa]"))a.href=wa(t(a.dataset.wa==="ask"?"waAsk":"waMsg"));
+compose();say("","");
+if(save){try{localStorage.setItem("pd-lang",lang)}catch(e){}}
+};
+for(const b of all(".lang button"))b.addEventListener("click",()=>setLang(b.dataset.l,true));
+for(const el of [F.n,F.b,F.s,F.m]){el.addEventListener("input",compose);el.addEventListener("change",compose)}
+const ready=()=>F.n.value.trim()&&F.m.value.trim();
+const fail=()=>{say(t("err"),"err");(F.n.value.trim()?F.m:F.n).focus()};
+for(const a of [sw,sm])a.addEventListener("click",e=>{if(!ready()){e.preventDefault();fail();return}compose();say(t("ok")+" "+WAS+".","ok")});
+byId("form").addEventListener("submit",e=>{e.preventDefault();if(!ready()){fail();return}say(t("hint"),"ok")});
+const hdr=document.querySelector(".top"),mb=document.querySelector(".menu");
+const closeMenu=()=>{hdr.classList.remove("open");mb.setAttribute("aria-expanded","false")};
+mb.addEventListener("click",()=>{const o=hdr.classList.toggle("open");mb.setAttribute("aria-expanded",String(o))});
+for(const a of all(".nav a"))a.addEventListener("click",closeMenu);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
+byId("yr").textContent=String(new Date().getFullYear());
+let first="";try{first=localStorage.getItem("pd-lang")||""}catch(e){}
+if(first!=="es"&&first!=="en")first=/^es\b/i.test(navigator.language||"es")?"es":"en";
+setLang(first,false);
+}
+</script>
+</body>
+</html>
